@@ -1,6 +1,6 @@
 # AODB Flight Performance Dashboard
 
-Live flight performance analytics for **JFK · LGA · EWR** (PANYNJ airports) built on SITA FlightStatus Global API data.
+Live flight performance analytics for **JFK · LGA · EWR** (New York & New Jersey airports) built on SITA FlightStatus Global API data.
 
 ## What It Does
 
@@ -117,7 +117,6 @@ Delayed Flights = SUM(flights_powerbi[delayed_flag])
 | Source | Data |
 |--------|------|
 | [SITA FlightStatus Global API](https://www.developer.aero) | Live departures & arrivals — JFK, LGA, EWR |
-| Azure Databricks (`uc_jfk.de_workbench`) | Historical SITA AODB data (VPN required) |
 
 ## SITA API Endpoints
 
