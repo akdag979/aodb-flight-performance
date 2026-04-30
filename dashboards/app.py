@@ -1,4 +1,4 @@
-"""PANYNJ AODB Flight Performance — Offline Dashboard."""
+"""Ontime Performance — Offline Dashboard."""
 
 import os
 import pandas as pd
@@ -6,7 +6,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-st.set_page_config(page_title="AODB Flight Performance", page_icon="✈️",
+st.set_page_config(page_title="On-time Performance", page_icon="✈️",
                    layout="wide", initial_sidebar_state="expanded")
 
 st.markdown("""
@@ -66,8 +66,8 @@ df_all = load()
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.markdown("## ✈️ AODB Flight Performance")
-    st.markdown("**PANYNJ · JFK · LGA · EWR**")
+    st.markdown("## ✈️ On-time Performance")
+    st.markdown("** · JFK · LGA · EWR**")
     st.divider()
     ap_sel  = st.multiselect("Airport",     ["JFK","LGA","EWR"],      default=["JFK","LGA","EWR"])
     ty_sel  = st.multiselect("Flight type", ["departures","arrivals"], default=["departures","arrivals"])
